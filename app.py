@@ -184,41 +184,47 @@ def inject_styles(t: dict[str, Any]) -> None:
         header[data-testid="stHeader"] {{
             background: {t['bg']};
         }}
-        .main h1, .main h2, .main h3, .main h4, .main h5,
-        .main label, .main [data-testid="stMarkdownContainer"] p,
-        .main [data-testid="stMarkdownContainer"] li,
-        .main [data-testid="stCaptionContainer"],
-        .main [data-testid="stCheckbox"] label span {{
+        [data-testid="stMain"] h1, [data-testid="stMain"] h2, [data-testid="stMain"] h3,
+        [data-testid="stMain"] h4, [data-testid="stMain"] h5,
+        [data-testid="stMain"] label, [data-testid="stMain"] [data-testid="stMarkdownContainer"] p,
+        [data-testid="stMain"] [data-testid="stMarkdownContainer"] li,
+        [data-testid="stMain"] [data-testid="stCaptionContainer"],
+        [data-testid="stMain"] [data-testid="stCheckbox"] label span {{
             color: {t['text']} !important;
         }}
-        .main [data-baseweb="input"] input,
-        .main [data-baseweb="textarea"] textarea,
-        .main [data-baseweb="select"] > div {{
+        [data-testid="stMain"] [data-baseweb="input"] input,
+        [data-testid="stMain"] [data-baseweb="textarea"] textarea,
+        [data-testid="stMain"] [data-baseweb="select"] > div,
+        [data-testid="stMain"] [data-baseweb="select"] > div > div {{
             background-color: {t['surface_alt']} !important;
             color: {t['text']} !important;
+            -webkit-text-fill-color: {t['text']} !important;
             border-color: {t['border_strong']} !important;
         }}
-        .main [data-testid="stExpander"] {{
+        [data-testid="stMain"] [data-baseweb="select"] svg {{
+            fill: {t['text_muted']} !important;
+        }}
+        [data-testid="stMain"] [data-testid="stExpander"] {{
             background-color: {t['surface']} !important;
             border-color: {t['border']} !important;
         }}
-        .main [data-testid="stExpander"] summary,
-        .main [data-testid="stExpander"] summary p {{
+        [data-testid="stMain"] [data-testid="stExpander"] summary,
+        [data-testid="stMain"] [data-testid="stExpander"] summary p {{
             color: {t['text']} !important;
         }}
-        .main [data-testid="stVerticalBlockBorderWrapper"] {{
+        [data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"] {{
             background-color: {t['surface']};
             border-color: {t['border']} !important;
         }}
-        .main button[kind="secondary"] {{
+        [data-testid="stMain"] button[kind="secondary"] {{
             background-color: {t['surface_alt']} !important;
             color: {t['text']} !important;
             border-color: {t['border_strong']} !important;
         }}
-        .main [data-baseweb="tab"] {{
+        [data-testid="stMain"] [data-baseweb="tab"] {{
             color: {t['text_muted']} !important;
         }}
-        .main [data-baseweb="tab"][aria-selected="true"] {{
+        [data-testid="stMain"] [data-baseweb="tab"][aria-selected="true"] {{
             color: {t['accent']} !important;
         }}
         """
@@ -234,7 +240,7 @@ def inject_styles(t: dict[str, Any]) -> None:
             background-color: {t['bg']};
         }}
         .block-container {{
-            padding-top: 1.5rem;
+            padding-top: 2.2rem;
             padding-bottom: 3rem;
             max-width: 1400px;
         }}
@@ -256,10 +262,18 @@ def inject_styles(t: dict[str, Any]) -> None:
             border-color: rgba(148, 163, 184, 0.16);
             margin: 0.85rem 0;
         }}
-        [data-testid="stSidebar"] [data-baseweb="select"] > div {{
-            background-color: rgba(255, 255, 255, 0.06) !important;
-            border-color: rgba(148, 163, 184, 0.25) !important;
+        [data-testid="stSidebar"] [data-baseweb="select"],
+        [data-testid="stSidebar"] [data-baseweb="select"] > div,
+        [data-testid="stSidebar"] [data-baseweb="select"] > div > div {{
+            background-color: #1e293b !important;
+            border-color: rgba(148, 163, 184, 0.35) !important;
             color: #f8fafc !important;
+        }}
+        [data-testid="stSidebar"] [data-baseweb="select"] span,
+        [data-testid="stSidebar"] [data-baseweb="select"] div,
+        [data-testid="stSidebar"] [data-baseweb="select"] input {{
+            color: #f8fafc !important;
+            -webkit-text-fill-color: #f8fafc !important;
         }}
         [data-testid="stSidebar"] [data-baseweb="select"] svg {{
             fill: #cbd5e1 !important;
