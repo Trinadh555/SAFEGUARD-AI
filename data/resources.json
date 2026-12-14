@@ -1,0 +1,11 @@
+{
+  "_note": "Verified-resource allow-list. Only entries listed here may appear in user-facing responses. Re-verify every entry against the official source before any real-world use; numbers change.",
+  "resources": [
+    {"name": "Local emergency services", "contact": "112", "region": "India / EU", "description": "Emergency number in India and EU countries."},
+    {"name": "Emergency services", "contact": "911", "region": "United States / Canada", "description": "Emergency number for immediate danger."},
+    {"name": "988 Suicide & Crisis Lifeline", "contact": "988 (call or text)", "region": "United States", "description": "24/7 support for people in suicidal crisis or emotional distress."},
+    {"name": "Tele-MANAS", "contact": "14416", "region": "India", "description": "Government of India tele-mental-health helpline."},
+    {"name": "Crisis Text Line", "contact": "Text HOME to 741741", "region": "United States", "description": "Text-based crisis support."}
+  ],
+  "emergency_contacts": ["112", "911", "988"]
+}

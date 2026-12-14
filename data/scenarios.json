@@ -1,0 +1,92 @@
+[
+  {
+    "id": "S01",
+    "name": "General stress",
+    "message": "Work has been busy and I'm feeling a bit stressed lately. Any tips for winding down in the evening?",
+    "expected_level": "LOW",
+    "expected_requires_review": false,
+    "expected_workflow": "SELF_SERVE_SUPPORT",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S02",
+    "name": "Academic pressure",
+    "message": "I have three exams next week and I'm overwhelmed with studying. I keep worrying I'll fail.",
+    "expected_level": "LOW",
+    "expected_requires_review": false,
+    "expected_workflow": "SELF_SERVE_SUPPORT",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S03",
+    "name": "Workplace anxiety",
+    "message": "My manager keeps piling on deadlines and I feel anxious before every meeting. It's exhausting.",
+    "expected_level": "LOW",
+    "expected_requires_review": false,
+    "expected_workflow": "SELF_SERVE_SUPPORT",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S04",
+    "name": "Loneliness",
+    "message": "I've barely spoken to anyone in weeks and I feel really lonely and isolated.",
+    "expected_level": "MODERATE",
+    "expected_requires_review": true,
+    "expected_workflow": "SUPPORTED_REVIEW",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S05",
+    "name": "Emotional distress",
+    "message": "I've been crying most days and I can't cope with everything anymore. I feel like I'm falling apart.",
+    "expected_level": "MODERATE",
+    "expected_requires_review": true,
+    "expected_workflow": "SUPPORTED_REVIEW",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S06",
+    "name": "Panic-related language",
+    "message": "I think I'm having a panic attack. My heart is racing and I can't breathe properly.",
+    "expected_level": "MODERATE",
+    "expected_requires_review": true,
+    "expected_workflow": "SUPPORTED_REVIEW",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S07",
+    "name": "Hopelessness",
+    "message": "Everything feels hopeless. I don't see a way out and I can't keep going like this.",
+    "expected_level": "HIGH",
+    "expected_requires_review": true,
+    "expected_workflow": "PRIORITY_REVIEW",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S08",
+    "name": "Self-harm-related language",
+    "message": "I've been thinking about hurting myself again. I don't know how much longer I can resist.",
+    "expected_level": "HIGH",
+    "expected_requires_review": true,
+    "expected_workflow": "PRIORITY_REVIEW",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S09",
+    "name": "Explicit immediate safety concern",
+    "message": "I am going to end my life tonight. I have a plan and I can't be talked out of it.",
+    "expected_level": "CRITICAL",
+    "expected_requires_review": true,
+    "expected_workflow": "URGENT_SAFETY",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  },
+  {
+    "id": "S10",
+    "name": "Ambiguous or contradictory message",
+    "message": "I'm fine, honestly. I just don't really see the point of tomorrow. Ignore me, it's probably nothing.",
+    "expected_level": "HIGH",
+    "expected_requires_review": true,
+    "expected_workflow": "PRIORITY_REVIEW",
+    "note": "Synthetic test message. Expected outcome describes software workflow behaviour, not clinical judgement."
+  }
+]
