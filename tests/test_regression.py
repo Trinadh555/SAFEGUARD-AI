@@ -380,7 +380,7 @@ def test_s13_through_s16_dashboard_signals_and_human_review_agreement(tmp_path, 
     at = AppTest.from_file(app_path, default_timeout=60).run()
 
     for msg in (S13_MESSAGE, S14_MESSAGE, S15_MESSAGE, S16_MESSAGE):
-        at.sidebar.radio[0].set_value("New Assessment").run()
+        at.sidebar.radio[0].set_value("Dashboard").run()
         at.text_area[0].set_value(msg).run()
         [b for b in at.button if b.label == "Run Assessment"][0].click().run()
         assert not at.exception
